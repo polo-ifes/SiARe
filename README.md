@@ -34,12 +34,13 @@ O SiARe é voltado a contextos de **administração pública**, **pesquisa aplic
 
 ---
 
-## 👥 Autores
+## 👤 Responsável pelo desenvolvimento e manutenção
 
 | Nome | Instituição | ORCID |
 |------|------------|-------|
 | **Victor Gianordoli** | Instituto Federal do Espírito Santo (IFES) | https://orcid.org/0000-0001-5905-0641 |
-| **Taciana de Lemos Dias** | Universidade Federal do Espírito Santo (UFES) | https://orcid.org/0000-0002-7172-1230 |
+
+Os créditos da versão original permanecem registrados no [arquivo de licença](LICENSE) e nos [metadados de citação](CITATION.cff).
 
 ---
 
