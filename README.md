@@ -1,13 +1,17 @@
 # 🧭 SiARe — Sistema de Acompanhamento de Relatórios  
 ### Monitoramento de Relatórios Técnicos e Administrativos de Projetos — **Versão 0.1 (27/01/2026)**
 
+Este repositório contém o código-fonte do SiARe, disponível para utilização no GitHub Pages.
+
+**Acesse o sistema:** [https://polo-ifes.github.io/SiARe/](https://polo-ifes.github.io/SiARe/)
+
 <p align="center">
   <img src="https://img.shields.io/badge/HTML-CSS--JS-blue?style=flat-square"/>
   <img src="https://img.shields.io/badge/Versão-0.1-orange?style=flat-square"/>
   <a href="https://creativecommons.org/licenses/by/4.0/">
     <img src="https://img.shields.io/badge/Licença-CC%20BY%204.0-lightgrey?style=flat-square"/>
   </a>
-  <img src="https://img.shields.io/badge/Grupo-ObservaGP-brightgreen?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Instituição-IFES-brightgreen?style=flat-square"/>
 </p>
 
 ---
@@ -18,7 +22,7 @@ O **SiARe — Sistema de Acompanhamento de Relatórios** é um sistema estático
 
 O sistema estrutura informações fundamentais do projeto — como **vigência**, **equipe executora** e **períodos de atuação** — e as consolida em uma **visualização matricial**, permitindo o acompanhamento de relatórios por **membro da equipe** e **mês de referência**.
 
-O SiARe é voltado a contextos de **administração pública**, **pesquisa aplicada**, **gestão de projetos institucionais** e **prestação de contas**, sendo desenvolvido no âmbito do **Grupo de Pesquisa ObservaGP (IFES/UFES)**.
+O SiARe é voltado a contextos de **administração pública**, **pesquisa aplicada**, **gestão de projetos institucionais** e **prestação de contas**, originalmente desenvolvido no âmbito do **Grupo de Pesquisa ObservaGP (IFES/UFES)** e atualmente mantido no repositório do Polo de Inovação Vitória – Ifes.
 
 ---
 
@@ -30,7 +34,7 @@ O SiARe é voltado a contextos de **administração pública**, **pesquisa aplic
 | **Tecnologias** | HTML, CSS, JavaScript |
 | **Arquitetura** | Sistema estático orientado a dados estruturados |
 | **Campo de Aplicação** | Administração Pública / Gestão de Projetos |
-| **Grupo de Pesquisa** | ObservaGP — IFES / UFES |
+| **Grupo de Pesquisa** | IFES / Polo de Inovação Vitória |
 
 ---
 
